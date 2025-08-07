@@ -1,0 +1,13 @@
+# Laravel
+app/vendor/
+app/node_modules/
+app/.env
+
+# WordPress
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-config.php
+
+# Logs and system files
+*.log
+.DS_Store
